@@ -1,0 +1,11 @@
+<Shell
+    x:Class="ClockLab.AppShell"
+    xmlns:local="clr-namespace:ClockLab"
+    Title="ClockLab">
+
+    <ShellContent
+        Title="Home"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage" />
+
+</Shell>

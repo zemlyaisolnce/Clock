@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:ClockLab"
+             x:Class="ClockLab.MainPage"
+             Shell.NavBarIsVisible="False"
+             BackgroundColor="Black">
+
+    <Grid x:Name="Root" Padding="20" RowDefinitions="*,*">
+
+        <!--часы-->
+        <local:ClockView Grid.Row="0" HeightRequest="100" VerticalOptions="Center" />
+
+        <!-- секундомер-->
+        <Grid x:Name="StopwatchPanel" Grid.Row="1" RowDefinitions="*,Auto">
+            <local:DotView x:Name="StopwatchDisplay" Text="00:00.0" HeightRequest="100" VerticalOptions="Center" />
+
+            <HorizontalStackLayout Grid.Row="1" HorizontalOptions="Center" Spacing="10">
+                <Button x:Name="StartStopButton" Text="Старт" Clicked="StartStopClicked" />
+                <Button Text="Сброс" Clicked="ResetClicked" />
+            </HorizontalStackLayout>
+        </Grid>
+
+    </Grid>
+</ContentPage>
